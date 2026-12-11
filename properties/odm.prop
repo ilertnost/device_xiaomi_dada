@@ -18,7 +18,8 @@ persist.sys.miui.camera.quickcamera.supported=true
 ro.vendor.dynamiccamera.ability_level=2
 
 # Display
-debug.sf.set_idle_timer_ms=110
+debug.sf.set_idle_timer_ms=300
+ro.surface_flinger.set_idle_timer_ms=300
 vendor.display.antiaging_service_retry_wait_time=10
 vendor.display.demura_long_timer=600000
 vendor.display.demura_primary_panel_override_high=19064576
