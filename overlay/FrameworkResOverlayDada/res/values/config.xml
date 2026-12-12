@@ -377,9 +377,6 @@
          60/90/120 Hz plus DDIC LTPO auto down to 1 Hz. -->
     <integer name="config_defaultPeakRefreshRate">120</integer>
 
-    <!-- The GMS Pixel config overlay points this at the removed Pixel Launcher. -->
-    <string name="config_recentsComponentName" translatable="false">com.android.launcher3/com.android.quickstep.RecentsActivity</string>
-
     <!-- The bounding path of the cutout region of the main built-in display. -->
     <string name="config_mainBuiltInDisplayCutout" translatable="false">M 0,25 C -19.882,25 -36,41.118 -36,61 C -36,80.882 -19.882,97 0,97 C 19.882,97 36,80.882 36,61 C 36,41.118 19.882,25 0,25 Z</string>
 
